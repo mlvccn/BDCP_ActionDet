@@ -1,0 +1,7 @@
+/.vscode
+/data
+/output
+/pretrained
+/openai
+__pycache__/
+**/__pycache__
