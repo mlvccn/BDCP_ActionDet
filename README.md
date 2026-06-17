@@ -74,6 +74,9 @@ Representative qualitative results on JHMDB-21 are shown below.
 <img src="assets/bdcp_qualitative_jhmdb.png" alt="BDCP Qualitative Results on JHMDB" width="400px"/>
 </p>
 
+## Contact
+If you have any questions, please feel free to contact Mr. Lingfeng He via email(232050197@hdu.edu.cn).
+
 ## Acknowledgements
 
 This project is built upon [STMixer](https://github.com/MCG-NJU/STMixer), [CLIP-ViP](https://github.com/microsoft/XPretrain/CLIP-ViP), and [OpenAI-CLIP](https://github.com/openai/CLIP). We sincerely thank contributors of all these great open-source repositories.
@@ -83,7 +86,7 @@ If this project helps your research, please update the citation entry below with
 
 ```bibtex
 @article{bdcp,
-  title={Mitigating Background Bias and Exploiting Class Text Priors for Open-Vocabulary Spatiotemporal Action Detection},
+  title={Mitigating background bias and exploiting class text priors for open-vocabulary spatiotemporal action detection},
   author={Author information to be updated},
   journal={To be updated},
   year={To be updated}
